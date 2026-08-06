@@ -1,0 +1,7 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "mcpb-contents/dist"
+  },
+  "exclude": ["**/*.test.ts"]
+}
